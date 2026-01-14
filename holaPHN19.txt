@@ -1,0 +1,3 @@
+"La informática tiene que ver con los ordenadores lo mismo que la astronomía con los telescopios" PHN19
+     -- Edsger W. Dijkstra
+
